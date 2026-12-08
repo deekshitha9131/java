@@ -1,0 +1,10 @@
+Method overloading                method overriding
+same method name                  same method signature
+different parameters              same parameters
+usually within same class         requires inheritance
+compile-time polymorphism         runtime polymorphism
+inheritance not required          inheritance required
+
+
+compiler determines which overloaded method to call based on the arguments and the their types
+actual object determines which over ridden method executes at run time
